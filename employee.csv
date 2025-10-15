@@ -1,0 +1,12 @@
+﻿"performance_id","employee_id","performance_score","performance_date","first_name","last_name","birt_date","hire_date","gender","department_id","department_name","education_id","education_level"
+1,1,36.4784694903924,"2022-10-13",Ignazio,Wharby,"1994-11-25","2022-08-29",Female,1,HR,4,Master's Degree
+2,2,38.40222708316501,"2020-07-31",Oralla,Minnette,"1999-09-30","2024-02-05",Male,6,Sales,3,Bachelor's Degree
+3,3,61.0410367577725,"2022-06-12",Uriah,Plowell,"1994-02-24","2022-03-09",Male,7,Legal,1,High School
+4,4,15.068316886181066,"2020-02-22",Jecho,Laraway,"1991-04-29","2022-07-14",Male,6,Sales,5,PhD
+5,5,54.08936348060487,"2020-02-11",Nettle,Kindleysides,"1992-10-12","2023-07-27",Male,8,Research and Development,1,High School
+6,6,80.67333418394043,"2022-03-24",Emmie,Simper,"1995-10-10","2023-12-18",Male,4,IT,5,PhD
+7,7,45.78888591104575,"2022-04-21",Annamaria,Camden,"1998-06-22","2023-02-03",Male,7,Legal,4,Master's Degree
+8,8,48.15436852138222,"2022-08-28",Hashim,Raper,"1997-01-05","2022-03-20",Female,3,Marketing,4,Master's Degree
+9,9,94.05782915152795,"2022-03-25",Ezequiel,Speedy,"1996-11-27","2023-06-23",Male,10,Administration,1,High School
+10,10,95.32636516472932,"2021-07-26",Bernard,Whatsize,"1994-04-25","2023-09-14",Male,6,Sales,5,PhD
+11,11,83.25610647569377,"2020-11-26",Neils,Boland,"1992-04-11","2022-06-08",Male,2,Finance,3,Bachelor's Degree
